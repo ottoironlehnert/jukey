@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Player runs dark by default — better in low-light bars. Magenta accent
+ * matches the web brand. */
+@layer base {
+  :root {
+    --background: 224 22% 6%;
+    --foreground: 30 10% 96%;
+    --primary: 322 88% 62%;
+    --primary-foreground: 224 24% 8%;
+    --muted: 224 14% 14%;
+    --muted-foreground: 220 10% 62%;
+    --accent: 224 14% 18%;
+    --accent-foreground: 30 10% 96%;
+    --border: 224 14% 20%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 30 10% 96%;
+    --radius: 0.75rem;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2 {
+    letter-spacing: -0.02em;
+  }
+}

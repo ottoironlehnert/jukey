@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nodo-admin": {
+      "type": "http",
+      "url": "https://api.nodo.com/api/admin/mcp",
+      "headers": {
+        "Authorization": "Bearer nodo_pat_shE3-FByZU6LH0yAsGMNqjxo6pqYjEAUJrejDczxmZQ"
+      }
+    }
+  }
+}
